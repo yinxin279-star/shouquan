@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "updated": "2026-12-03",
+  "revoked": [],
+  "notes": {},
+  "tools": {
+    "审计数据处理工具": { "prefix": "SAP-", "latest": "1.14.3", "notice": "" }
+  }
+}
