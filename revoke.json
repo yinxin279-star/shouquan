@@ -1,9 +1,12 @@
 {
   "format": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "revoked": [],
   "notes": {},
   "tools": {
-    "审计数据处理工具": { "prefix": "SAP-", "latest": "1.14.3", "notice": "" }
+    "审计数据处理工具": { "prefix": "SAP-", "latest": "1.14.6", "notice": "" },
+    "问题汇报助手": { "prefix": "HB-", "latest": "2.2", "notice": "" },
+    "合同资产账龄与毛利分析工具": { "prefix": "GP-", "latest": "1.2", "notice": "" },
+    "财务云审计一体化": { "prefix": "YC-", "latest": "2.3.1", "notice": "" }
   }
 }
